@@ -13609,17 +13609,47 @@
    "texte_lu": true,
    "analyse_langue": 3,
    "analyse_criteres": 5
+  },
+  {
+   "id": "c65472ac5454dcf9",
+   "titre_original": "Le club de Vinon-sur-Verdon recherche un(e) secrétaire-accueil (H/F)",
+   "titre_fr": "Le club de Vinon-sur-Verdon recherche un(e) secrétaire-accueil (H/F)",
+   "lien": "https://www.ffvp.fr/bourse-a-emploi/le-club-de-vinon-sur-verdon-recherche-une-secretaire-accueil-h-f",
+   "source": "FFVP — bourse à l'emploi (France)",
+   "langue": "fr",
+   "region": "Europe",
+   "date_publication": "2026-12-02T12:56:37+00:00",
+   "extrait": "Situé en Provence, au bord du Verdon, Vinon-sur-Verdon est l’un des grands terrains de vol en planeur en France. Chaque saison, le club reçoit des pilotes de toute la France... The post Le club de Vinon-sur-Verdon recherche un(e) secrétaire-accueil (H/F) appeared first on Fédération Française de Vol en Planeur .",
+   "premiere_collecte": "2026-12-03T04:53:47.744369+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:planeur|mention",
+    "contrat:CDD|mention",
+    "contrat:CDI|mention",
+    "secteur:formation|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": null,
+    "heures_max_exigees": null,
+    "langues_exigees": {},
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
   }
  ],
- "derniere_collecte": "2026-12-01T23:46:13.999075+00:00",
+ "derniere_collecte": "2026-12-03T04:53:47.744369+00:00",
  "compagnies": {
   "French bee": {
    "offres_ouvertes": 4,
-   "releve_le": "2026-12-01T23:46:13.999075+00:00"
+   "releve_le": "2026-12-03T04:53:47.744369+00:00"
   },
   "Air Caraïbes": {
    "offres_ouvertes": 10,
-   "releve_le": "2026-12-01T23:46:13.999075+00:00"
+   "releve_le": "2026-12-03T04:53:47.744369+00:00"
   }
  }
 }
