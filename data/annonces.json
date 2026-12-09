@@ -13639,17 +13639,1202 @@
    "texte_lu": true,
    "analyse_langue": 3,
    "analyse_criteres": 5
+  },
+  {
+   "id": "0d54d5a2888f8759",
+   "titre_original": "737 Part-Time Simulator Instructor Pilot — 2 Locations",
+   "titre_fr": "737 Part-Time Simulator Instructor Pilot — 2 Locations",
+   "lien": "https://www.allflyingjobs.com/jobs/737-part-time-simulator-instructor-pilot",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Monde",
+   "date_publication": "2026-12-08T00:00:00+00:00",
+   "extrait": "On this page you can apply for Pilot job vacancy: 737 Part-Time Simulator Instructor Pilot",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:essais en vol|mention",
+    "contrat:temps partiel|mention",
+    "responsabilite:instruction|mention",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": null,
+    "heures_max_exigees": null,
+    "langues_exigees": {},
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "01bda6ed534560dd",
+   "titre_original": "Technical Specialist (Technical Pilot)",
+   "titre_fr": "Technical Specialist (Technical Pilot)",
+   "lien": "https://www.allflyingjobs.com/jobs/technical-specialist-technical-pilot",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Asie",
+   "date_publication": "2026-12-08T18:43:02+00:00",
+   "extrait": "Company DescriptionBe part of the journey!Our mission is to be the preferred airline of our customers and our team.Open-mindedness,",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:essais en vol|mention",
+    "responsabilite:encadrement|mention",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": null,
+    "heures_max_exigees": null,
+    "langues_exigees": {},
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "2ba8e1e492317ec7",
+   "titre_original": "Falcon EASy Instructor Pilot — Dallas",
+   "titre_fr": "Falcon EASy Instructor Pilot — Dallas",
+   "lien": "https://www.allflyingjobs.com/jobs/falcon-easy-instructor-pilot",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Amérique du Nord",
+   "date_publication": "2026-12-04T18:25:47+00:00",
+   "extrait": "On this page you can apply for Pilot job vacancy: Falcon EASy Instructor Pilot",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:essais en vol|mention",
+    "responsabilite:instruction|mention",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": null,
+    "heures_max_exigees": null,
+    "langues_exigees": {},
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "ebe1d66ac98207ef",
+   "titre_original": "Emerald - Type Rated ATR 72 First Officer",
+   "titre_fr": "Emerald - Type Rated ATR 72 First Officer",
+   "lien": "https://www.allflyingjobs.com/jobs/emerald-type-rated-atr-72-first-officer",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Monde",
+   "date_publication": "2026-01-29T12:41:29+00:00",
+   "extrait": "Nobox are inviting applications from experienced ATR First Officers on behalf of Emerald Airlines to join their Belfast base.This is a",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:essais en vol|mention",
+    "activite:rotation imposée|exigence",
+    "certificat:classe 1|exigence",
+    "experience:heures:500-1500|exigence",
+    "langue:anglais5|exigence",
+    "qualification:de type non requise|exigence",
+    "seniorite:confirmé|mention",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": 500,
+    "heures_max_exigees": 500,
+    "langues_exigees": {
+     "anglais": 5
+    },
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "043be2d326ec59e6",
+   "titre_original": "A330 First Officer Sun PhuQuoc",
+   "titre_fr": "A330 First Officer Sun PhuQuoc",
+   "lien": "https://www.allflyingjobs.com/jobs/a330-first-officer-sun-phuquoc-0",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Monde",
+   "date_publication": "2026-08-18T15:09:26+00:00",
+   "extrait": "Nobox and SG Aviation Services are inviting applications from experienced A330 First Officers on behalf of our client, Sun Phuquoc",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:essais en vol|mention",
+    "certificat:classe 1|exigence",
+    "experience:heures:500-1500|exigence",
+    "langue:anglais4|exigence",
+    "licence:ATPL|exigence",
+    "licence:CPL|exigence",
+    "seniorite:confirmé|mention",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": 500,
+    "heures_max_exigees": 500,
+    "langues_exigees": {
+     "anglais": 4
+    },
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "5327fc311e5102ba",
+   "titre_original": "Initiative application - First Officer (m/f/d) for Learjet 60 — Nuremberg",
+   "titre_fr": "Initiative application - First Officer (m/f/d) for Learjet 60 — Nuremberg",
+   "lien": "https://www.allflyingjobs.com/jobs/initiative-application-first-officer-mfd-learjet-60",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Europe",
+   "date_publication": "2026-12-08T10:53:14+00:00",
+   "extrait": "FAI rent-a-jet GmbH, member of FAI Aviation Group, is one of Europe's leading private jet charter companies and a trusted partner for",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:astreinte|mention",
+    "activite:charter|mention",
+    "activite:essais en vol|mention",
+    "certificat:MCC|mention",
+    "certificat:classe 1|mention",
+    "licence:ATPL gelé|mention",
+    "licence:ATPL|mention",
+    "licence:CPL|mention",
+    "licence:EASA|mention",
+    "responsabilite:sécurité|exigence",
+    "secteur:aviation d'affaires|mention",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": null,
+    "heures_max_exigees": null,
+    "langues_exigees": {},
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "3a7035a49499152d",
+   "titre_original": "Initiative application - First Officer (m/f/d) for Challenger 604 — Nuremberg",
+   "titre_fr": "Initiative application - First Officer (m/f/d) for Challenger 604 — Nuremberg",
+   "lien": "https://www.allflyingjobs.com/jobs/initiative-application-first-officer-mfd-challenger-604",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Europe",
+   "date_publication": "2026-12-08T10:53:14+00:00",
+   "extrait": "FAI rent-a-jet GmbH, member of FAI Aviation Group, is one of Europe's leading private jet charter companies and a trusted partner for",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:astreinte|mention",
+    "activite:charter|mention",
+    "activite:essais en vol|mention",
+    "certificat:MCC|mention",
+    "certificat:classe 1|mention",
+    "licence:ATPL gelé|mention",
+    "licence:ATPL|mention",
+    "licence:CPL|mention",
+    "licence:EASA|mention",
+    "responsabilite:sécurité|exigence",
+    "secteur:aviation d'affaires|mention",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": null,
+    "heures_max_exigees": null,
+    "langues_exigees": {},
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "067d636306c7d1a9",
+   "titre_original": "CY10827 - First Officers (non experienced pilots) — Larnaca",
+   "titre_fr": "CY10827 - First Officers (non experienced pilots) — Larnaca",
+   "lien": "https://www.allflyingjobs.com/jobs/cy10827-first-officers-non-experienced-pilots",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Monde",
+   "date_publication": "2026-12-08T10:52:34+00:00",
+   "extrait": "We’re Hiring: First Officers (non experienced pilots) First Officers (non experienced pilots) Get your boarding pass for a flying",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:essais en vol|mention",
+    "certificat:MCC|atout",
+    "certificat:UPRT|mention",
+    "certificat:classe 1|mention",
+    "experience:heures:0-500|exigence",
+    "langue:anglais5|exigence",
+    "licence:ATPL gelé|mention",
+    "licence:ATPL|mention",
+    "licence:EASA|mention",
+    "licence:IR|mention",
+    "qualification:de type non requise|exigence",
+    "secteur:formation|mention",
+    "seniorite:confirmé|mention",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": 250,
+    "heures_max_exigees": 250,
+    "langues_exigees": {
+     "anglais": 5
+    },
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "4871d51b71f7e2bc",
+   "titre_original": "Royal Air Maroc - E190 Captains & First Officers — Morocco",
+   "titre_fr": "Royal Air Maroc - E190 Captains & First Officers — Morocco",
+   "lien": "https://www.allflyingjobs.com/jobs/royal-air-maroc-e190-captains-first-officers",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Afrique",
+   "date_publication": "2026-12-04T18:04:02+00:00",
+   "extrait": "Royal Air Maroc - E190 Captains & First Officers Captains and First Officers Morocco Contract Flight Crew International Embraer",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:base libre|atout",
+    "activite:essais en vol|mention",
+    "certificat:classe 1|atout",
+    "experience:heures:0-500|atout",
+    "qualification:de type à détenir|atout",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": null,
+    "heures_max_exigees": null,
+    "langues_exigees": {},
+    "type_rating_exige": true,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "5520e3aed512957f",
+   "titre_original": "✈️ A330 First Officer | Tax-Friendly Package & Career Growth — Vietnam",
+   "titre_fr": "✈️ A330 First Officer | Tax-Friendly Package & Career Growth — Vietnam",
+   "lien": "https://www.allflyingjobs.com/jobs/a330-first-officer-tax-friendly-package-career-growth",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Asie",
+   "date_publication": "2026-12-04T18:04:02+00:00",
+   "extrait": "âï¸ A330 First Officer | Tax-Friendly Package & Career Growth First Officer Vietnam Contract Flight Crew International",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:base libre|mention",
+    "activite:essais en vol|mention",
+    "activite:rotation imposée|mention",
+    "experience:heures:500-1500|mention",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": null,
+    "heures_max_exigees": null,
+    "langues_exigees": {},
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "5effa8637687b183",
+   "titre_original": "Helicopter Pilot — US-NJ-West Milford",
+   "titre_fr": "Helicopter Pilot — US-NJ-West Milford",
+   "lien": "https://www.allflyingjobs.com/jobs/helicopter-pilot-73",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Amérique du Nord",
+   "date_publication": "2026-12-04T14:17:00+00:00",
+   "extrait": "Helicopter Pilot Location US-NJ-West Milford ID 2026-13434 Category Aviation Position Type Regular Full-Time Remote No",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:essais en vol|mention",
+    "activite:hélicoptère|mention",
+    "activite:militaire|exigence",
+    "contrat:expatriation|mention",
+    "experience:heures:500-1500|exigence",
+    "licence:FAA|exigence",
+    "licence:IR|exigence",
+    "secteur:fret|mention",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": 50,
+    "heures_max_exigees": 1000,
+    "langues_exigees": {},
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "cf48ced5181a4c6a",
+   "titre_original": "Manager, Pilot Training Programs",
+   "titre_fr": "Manager, Pilot Training Programs",
+   "lien": "https://www.allflyingjobs.com/jobs/manager-pilot-training-programs",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Asie",
+   "date_publication": "2026-12-05T18:41:01+00:00",
+   "extrait": "Job vacancy details: Company DescriptionBe part of the journey!Our mission is to be the preferred airline of our customers and our team.Open-mindedness,",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:essais en vol|mention",
+    "responsabilite:encadrement|mention",
+    "responsabilite:instruction|mention",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": null,
+    "heures_max_exigees": null,
+    "langues_exigees": {},
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "3336f440c8908b3f",
+   "titre_original": "Global 8000 & Global 6000 Captain - Van Nuys, CA — US-CA-Van Nuys",
+   "titre_fr": "Global 8000 & Global 6000 Captain - Van Nuys, CA — US-CA-Van Nuys",
+   "lien": "https://www.allflyingjobs.com/jobs/global-8000-global-6000-captain-van-nuys-ca",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Amérique du Nord",
+   "date_publication": "2026-12-04T18:51:02+00:00",
+   "extrait": "Global 8000 & Global 6000 Captain - Van Nuys, CA Location US-CA-Van Nuys ID 2026-2763 Category Pilot Position Type Full-Time",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:astreinte|exigence",
+    "activite:essais en vol|mention",
+    "experience:heures:3000+|exigence",
+    "qualification:de type à détenir|exigence",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": 250,
+    "heures_max_exigees": 3000,
+    "langues_exigees": {},
+    "type_rating_exige": true,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "f1039a512bce0d05",
+   "titre_original": "Embraer 175 Instructors and Examiners (TRI/TRE) Needed Now! — Abidjan CI",
+   "titre_fr": "Embraer 175 Instructors and Examiners (TRI/TRE) Needed Now! — Abidjan CI",
+   "lien": "https://www.allflyingjobs.com/jobs/embraer-175-instructors-and-examiners-tritre-needed-now",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Monde",
+   "date_publication": "2026-12-04T18:49:02+00:00",
+   "extrait": "Pilot Jobs Embraer 175 Instructors and Examiners (TRI/TRE) Needed Now! Air Cote d'Ivoire recruiting for a brand new E-Jet fleet!",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:essais en vol|mention",
+    "activite:régional|mention",
+    "certificat:classe 1|exigence",
+    "contrat:expatriation|mention",
+    "experience:heures:500-1500|exigence",
+    "langue:anglais4|exigence",
+    "licence:ATPL|exigence",
+    "responsabilite:contrôle|mention",
+    "responsabilite:instruction|mention",
+    "responsabilite:sécurité|mention",
+    "seniorite:confirmé|mention",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": 1000,
+    "heures_max_exigees": 1000,
+    "langues_exigees": {
+     "anglais": 4
+    },
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "2a26cf259245057f",
+   "titre_original": "Embraer 175 - Captains Needed Now! — Abidjan CI",
+   "titre_fr": "Embraer 175 - Captains Needed Now! — Abidjan CI",
+   "lien": "https://www.allflyingjobs.com/jobs/embraer-175-captains-needed-now",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Monde",
+   "date_publication": "2026-12-04T18:49:02+00:00",
+   "extrait": "Pilot Jobs Embraer 175 - Captains Needed Now! Be part of the new E-Jet Fleet at CDI Abidjan, CI USD 8500 Gross Apply Air Côte",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:essais en vol|mention",
+    "activite:régional|mention",
+    "certificat:classe 1|exigence",
+    "contrat:CDI|mention",
+    "contrat:expatriation|mention",
+    "experience:heures:500-1500|exigence",
+    "langue:anglais4|exigence",
+    "licence:ATPL|exigence",
+    "responsabilite:sécurité|mention",
+    "seniorite:confirmé|mention",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": 1000,
+    "heures_max_exigees": 1000,
+    "langues_exigees": {
+     "anglais": 4
+    },
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "16136bd6569893c4",
+   "titre_original": "Chief Pilot – Challenger 350 / 3500 — United Kingdom",
+   "titre_fr": "Chief Pilot – Challenger 350 / 3500 — United Kingdom",
+   "lien": "https://www.allflyingjobs.com/jobs/chief-pilot-challenger-350-3500",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Europe",
+   "date_publication": "2026-12-04T18:14:01+00:00",
+   "extrait": "Crewlink Ireland, part of Nobox Group are official recruitment partners of Ryanair Group for a range of positions including Pilots,",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:essais en vol|mention",
+    "certificat:classe 1|mention",
+    "licence:ATPL|mention",
+    "licence:EASA|mention",
+    "responsabilite:encadrement|mention",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": null,
+    "heures_max_exigees": null,
+    "langues_exigees": {},
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "a7519db557f1d4ee",
+   "titre_original": "Falcon 2000EX EASy Captain - Van Nuys, CA — US-CA-Van Nuys",
+   "titre_fr": "Falcon 2000EX EASy Captain - Van Nuys, CA — US-CA-Van Nuys",
+   "lien": "https://www.allflyingjobs.com/jobs/falcon-2000ex-easy-captain-van-nuys-ca",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Amérique du Nord",
+   "date_publication": "2026-12-03T18:47:01+00:00",
+   "extrait": "Falcon 2000EX EASy Captain - Van Nuys, CA Location US-CA-Van Nuys ID 2026-2699 Category Pilot Position Type Full-Time Remote",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:astreinte|exigence",
+    "activite:essais en vol|mention",
+    "experience:heures:1500-3000|exigence",
+    "qualification:de type à détenir|exigence",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": 250,
+    "heures_max_exigees": 1500,
+    "langues_exigees": {},
+    "type_rating_exige": true,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "268b99fd5cbb42a9",
+   "titre_original": "Challenger 650 Captain - Bedford, MA — US-MA-Bedford",
+   "titre_fr": "Challenger 650 Captain - Bedford, MA — US-MA-Bedford",
+   "lien": "https://www.allflyingjobs.com/jobs/challenger-650-captain-bedford-ma-0",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Amérique du Nord",
+   "date_publication": "2026-12-03T18:47:01+00:00",
+   "extrait": "Challenger 650 Captain - Bedford, MA Location US-MA-Bedford ID 2026-2698 Category Pilot Position Type Full-Time Remote No",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:astreinte|exigence",
+    "activite:essais en vol|mention",
+    "experience:heures:1500-3000|exigence",
+    "qualification:de type à détenir|exigence",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": 250,
+    "heures_max_exigees": 1500,
+    "langues_exigees": {},
+    "type_rating_exige": true,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "bed1b413758c0e8d",
+   "titre_original": "PIC – Bombardier Global 500 (Based in DJT) — Jet Linx Miami",
+   "titre_fr": "PIC – Bombardier Global 500 (Based in DJT) — Jet Linx Miami",
+   "lien": "https://www.allflyingjobs.com/jobs/pic-bombardier-global-500-based-djt",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Monde",
+   "date_publication": "2026-12-03T18:41:02+00:00",
+   "extrait": "Apply Description Pilot in Command – Bombardier Global Express Full-Time – Miami, FL Jet Linx is seeking qualified Pilot in Comm",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:astreinte|exigence",
+    "activite:essais en vol|mention",
+    "experience:heures:3000+|exigence",
+    "licence:FAA|exigence",
+    "responsabilite:encadrement|mention",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": 300,
+    "heures_max_exigees": 3500,
+    "langues_exigees": {},
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "8a79bae9ae5af5af",
+   "titre_original": "First Officer BD700 - Open Based - 15/15 roster — Nice",
+   "titre_fr": "First Officer BD700 - Open Based - 15/15 roster — Nice",
+   "lien": "https://www.allflyingjobs.com/jobs/first-officer-bd700-open-based-1515-roster",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Europe",
+   "date_publication": "2026-09-02T17:36:57+00:00",
+   "extrait": "For more than two decades, Global Jet, a leading European Aircraft Management company, has been delivering excellence, reliability,",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:essais en vol|mention",
+    "activite:rotation imposée|mention",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": null,
+    "heures_max_exigees": null,
+    "langues_exigees": {},
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "7dab09e110db5d6b",
+   "titre_original": "Direct Entry First Officer A320 (100%, all genders) — Z\\u00fcrich-Airport",
+   "titre_fr": "Direct Entry First Officer A320 (100%, all genders) — Z\\u00fcrich-Airport",
+   "lien": "https://www.allflyingjobs.com/jobs/direct-entry-first-officer-a320-100-all-genders-0",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Europe",
+   "date_publication": "2026-12-03T18:39:02+00:00",
+   "extrait": "Direct Entry First Officer A320 (100%, all genders) Standort: Zürich-Airport Einstiegslevel: Direkteinstieg Berufsfeld: Pilot:in",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:essais en vol|mention",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": null,
+    "heures_max_exigees": null,
+    "langues_exigees": {},
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "929eb471a4237af5",
+   "titre_original": "B787 First Officer - Royal Air Maroc - Casablanca — Casablanca",
+   "titre_fr": "B787 First Officer - Royal Air Maroc - Casablanca — Casablanca",
+   "lien": "https://www.allflyingjobs.com/jobs/b787-first-officer-royal-air-maroc-casablanca",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Afrique",
+   "date_publication": "2026-12-03T18:39:02+00:00",
+   "extrait": "Job Description Our client, Royal Air Maroc, are recruiting B787 First Officers to join their team in Casablanca, Morocco. Royal Air",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:essais en vol|mention",
+    "experience:heures:0-500|exigence",
+    "licence:EASA|exigence",
+    "licence:FAA|exigence",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": 300,
+    "heures_max_exigees": 300,
+    "langues_exigees": {},
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "386cf62399b7e735",
+   "titre_original": "First Officer- Managed Aircraft G7500- Part 91 (Home based) — 2026-7039",
+   "titre_fr": "First Officer- Managed Aircraft G7500- Part 91 (Home based) — 2026-7039",
+   "lien": "https://www.allflyingjobs.com/jobs/first-officer-managed-aircraft-g7500-part-91-home-based",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Amérique du Nord",
+   "date_publication": "2026-12-02T18:43:02+00:00",
+   "extrait": "First Officer- Managed Aircraft G7500- Part 91 (Home based) Requisition ID 2026-7039 Category Flight Deck Location United States",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:essais en vol|mention",
+    "experience:heures:0-500|exigence",
+    "licence:FAA|atout",
+    "secteur:aviation d'affaires|mention",
+    "seniorite:confirmé|mention",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": 150,
+    "heures_max_exigees": 150,
+    "langues_exigees": {},
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "59bf4fa067f5af91",
+   "titre_original": "First Officer- Managed Aircraft G-V (MMU based) — 2026-7038",
+   "titre_fr": "First Officer- Managed Aircraft G-V (MMU based) — 2026-7038",
+   "lien": "https://www.allflyingjobs.com/jobs/first-officer-managed-aircraft-g-v-mmu-based",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Amérique du Nord",
+   "date_publication": "2026-12-02T18:43:02+00:00",
+   "extrait": "First Officer- Managed Aircraft G-V (MMU based) Requisition ID 2026-7038 Category Flight Deck Location United States Work Base",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:essais en vol|mention",
+    "experience:heures:0-500|atout",
+    "licence:FAA|atout",
+    "secteur:aviation d'affaires|mention",
+    "seniorite:confirmé|mention",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": null,
+    "heures_max_exigees": null,
+    "langues_exigees": {},
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "1682bd4944b760e6",
+   "titre_original": "Pilot (First Officer) - East, Midwest Central, West Region — US\\n \\n +187 more\\u2026",
+   "titre_fr": "Pilot (First Officer) - East, Midwest Central, West Region — US\\n \\n +187 more\\u2026",
+   "lien": "https://www.allflyingjobs.com/jobs/pilot-first-officer-east-midwest-central-west-region",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Amérique du Nord",
+   "date_publication": "2026-12-02T18:29:01+00:00",
+   "extrait": "Title: Pilot (First Officer) - East, Midwest Central, West Region Company: NetJets Aviation, Inc. Area of Interest: Crewmembers",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:essais en vol|mention",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": null,
+    "heures_max_exigees": null,
+    "langues_exigees": {},
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "848a114fa7175a68",
+   "titre_original": "Synthetic Flight Instructor / Type Rating Instructor / Examiner 60–100 % (m/w/divers) — Germany, Berlin, Frankfurt",
+   "titre_fr": "Synthetic Flight Instructor / Type Rating Instructor / Examiner 60–100 % (m/w/divers) — Germany, Berlin, Frankfurt",
+   "lien": "https://www.allflyingjobs.com/jobs/synthetic-flight-instructor-type-rating-instructor-examiner-60-100-mwdivers",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Europe",
+   "date_publication": "2026-12-01T18:32:02+00:00",
+   "extrait": "Synthetic Flight Instructor / Type Rating Instructor / Examiner 60–100 % (m/w/divers) FAKTEN Standort Berlin oder Frankfurt am",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": {
+    "extrait": "Level 4 Deutsch",
+    "nature": "exigence",
+    "source": "citee"
+   },
+   "criteres": [
+    "activite:essais en vol|mention",
+    "licence:ATPL|exigence",
+    "licence:EASA|exigence",
+    "responsabilite:contrôle|mention",
+    "responsabilite:instruction|mention",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": null,
+    "heures_max_exigees": null,
+    "langues_exigees": {},
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "92d25d515fa8793a",
+   "titre_original": "Synthetic Flight Instructor / Type Rating Instructor / Examiner 50–100 % (m/w/divers) — Germany, Austria, Vienna",
+   "titre_fr": "Synthetic Flight Instructor / Type Rating Instructor / Examiner 50–100 % (m/w/divers) — Germany, Austria, Vienna",
+   "lien": "https://www.allflyingjobs.com/jobs/synthetic-flight-instructor-type-rating-instructor-examiner-50-100-mwdivers",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Europe",
+   "date_publication": "2026-12-01T18:32:02+00:00",
+   "extrait": "Synthetic Flight Instructor / Type Rating Instructor / Examiner 50–100 % (m/w/divers) FAKTEN Standort Wien Berufsfeld Training",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": {
+    "extrait": "Level 4 Deutsch",
+    "nature": "exigence",
+    "source": "citee"
+   },
+   "criteres": [
+    "activite:essais en vol|mention",
+    "licence:ATPL|exigence",
+    "licence:EASA|exigence",
+    "responsabilite:contrôle|mention",
+    "responsabilite:instruction|mention",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": null,
+    "heures_max_exigees": null,
+    "langues_exigees": {},
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "652ecebc6e4c41a6",
+   "titre_original": "Peach Aviation - NTR Captains — Japan",
+   "titre_fr": "Peach Aviation - NTR Captains — Japan",
+   "lien": "https://www.allflyingjobs.com/jobs/peach-aviation-ntr-captains-0",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Asie",
+   "date_publication": "2026-12-01T18:04:02+00:00",
+   "extrait": "On this page you can apply for Pilot job vacancy: Peach Aviation - NTR Captains",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:essais en vol|mention",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": null,
+    "heures_max_exigees": null,
+    "langues_exigees": {},
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "04ff55b4896bfaca",
+   "titre_original": "Helicopter Pilot — US-CA-Fresno",
+   "titre_fr": "Helicopter Pilot — US-CA-Fresno",
+   "lien": "https://www.allflyingjobs.com/jobs/helicopter-pilot-61",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Amérique du Nord",
+   "date_publication": "2026-11-30T19:19:00+00:00",
+   "extrait": "Helicopter Pilot Location US-CA-Fresno ID 2026-12939 Category Aviation Position Type Regular Full-Time Remote No Location",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:essais en vol|mention",
+    "activite:hélicoptère|mention",
+    "contrat:expatriation|mention",
+    "experience:heures:500-1500|exigence",
+    "licence:FAA|exigence",
+    "licence:IR|exigence",
+    "secteur:fret|mention",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": 50,
+    "heures_max_exigees": 1000,
+    "langues_exigees": {},
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "698563c47e262d76",
+   "titre_original": "Type Rated First Officer Airbus",
+   "titre_fr": "Type Rated First Officer Airbus",
+   "lien": "https://www.allflyingjobs.com/jobs/type-rated-first-officer-airbus",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Moyen-Orient",
+   "date_publication": "2026-12-01T18:12:22+00:00",
+   "extrait": "General Information Ref # 260000GO Location Qatar-Doha Job family Pilots & Flight Operations Closing Date: 2027-03-01",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:essais en vol|mention",
+    "certificat:classe 1|exigence",
+    "experience:heures:500-1500|exigence",
+    "langue:anglais4|exigence",
+    "licence:ATPL gelé|exigence",
+    "licence:ATPL|exigence",
+    "licence:IR|exigence",
+    "seniorite:confirmé|mention",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": 500,
+    "heures_max_exigees": 1000,
+    "langues_exigees": {
+     "anglais": 4
+    },
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "f4583bc918c9e633",
+   "titre_original": "E190 Captains & FO TR Pilots - Air Peace — Nigeria",
+   "titre_fr": "E190 Captains & FO TR Pilots - Air Peace — Nigeria",
+   "lien": "https://www.allflyingjobs.com/jobs/e190-captains-fo-tr-pilots-air-peace",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Afrique",
+   "date_publication": "2026-11-30T18:04:02+00:00",
+   "extrait": "E190 Captains & FO TR Pilots - Air Peace Captains and First Officers Nigeria Contract Flight Crew International Embraer ERJ 170",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:base libre|mention",
+    "activite:essais en vol|mention",
+    "experience:heures:500-1500|exigence",
+    "licence:ATPL|exigence",
+    "licence:EASA|exigence",
+    "licence:FAA|exigence",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": 500,
+    "heures_max_exigees": 1000,
+    "langues_exigees": {},
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "6cae4925482dccac",
+   "titre_original": "Gulfstream G650ER Captain - Commutable — US-",
+   "titre_fr": "Gulfstream G650ER Captain - Commutable — US-",
+   "lien": "https://www.allflyingjobs.com/jobs/gulfstream-g650er-captain-commutable",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Amérique du Nord",
+   "date_publication": "2026-11-30T18:38:02+00:00",
+   "extrait": "Gulfstream G650ER Captain - Commutable Location US- ID 2026-2664 Category Pilot Position Type Full-Time Remote No Overview",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:astreinte|exigence",
+    "activite:base libre|mention",
+    "activite:essais en vol|mention",
+    "experience:heures:1500-3000|exigence",
+    "qualification:de type à détenir|exigence",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": 250,
+    "heures_max_exigees": 1500,
+    "langues_exigees": {},
+    "type_rating_exige": true,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "3f73ba09d08c88ca",
+   "titre_original": "PIC – Citation XLS+ — Jet Linx Minneapolis",
+   "titre_fr": "PIC – Citation XLS+ — Jet Linx Minneapolis",
+   "lien": "https://www.allflyingjobs.com/jobs/pic-citation-xls-1",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Monde",
+   "date_publication": "2026-11-30T18:30:03+00:00",
+   "extrait": "Apply Description Pilot in Command – Citation XLS+Full-Time – Minneapolis, MNJet Linx is seeking qualified Pilot in Command cand",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:astreinte|exigence",
+    "activite:essais en vol|mention",
+    "experience:heures:3000+|exigence",
+    "licence:FAA|exigence",
+    "responsabilite:encadrement|mention",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": 300,
+    "heures_max_exigees": 3500,
+    "langues_exigees": {},
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "a000a0893d2950f5",
+   "titre_original": "Senior First Officer - Direct Entry Pilot long-haul and short-haul - UK CAA licence holder — Heathrow, England",
+   "titre_fr": "Senior First Officer - Direct Entry Pilot long-haul and short-haul - UK CAA licence holder — Heathrow, England",
+   "lien": "https://www.allflyingjobs.com/jobs/senior-first-officer-direct-entry-pilot-long-haul-and-short-haul-uk-caa-licence-holder",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Europe",
+   "date_publication": "2026-11-30T18:00:03+00:00",
+   "extrait": "On this page you can apply for Pilot job vacancy: Senior First Officer - Direct Entry Pilot long-haul and short-haul - UK CAA licence holder",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:essais en vol|mention",
+    "activite:long-courrier|mention",
+    "activite:régional|mention",
+    "seniorite:confirmé|mention",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": null,
+    "heures_max_exigees": null,
+    "langues_exigees": {},
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "a6567c829bda3ec8",
+   "titre_original": "First Officer - Direct Entry Pilot - Long-haul - UK CAA licence holder — Heathrow, England",
+   "titre_fr": "First Officer - Direct Entry Pilot - Long-haul - UK CAA licence holder — Heathrow, England",
+   "lien": "https://www.allflyingjobs.com/jobs/first-officer-direct-entry-pilot-long-haul-uk-caa-licence-holder",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Europe",
+   "date_publication": "2026-11-30T18:00:03+00:00",
+   "extrait": "On this page you can apply for Pilot job vacancy: First Officer - Direct Entry Pilot - Long-haul - UK CAA licence holder",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:essais en vol|mention",
+    "activite:long-courrier|mention",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": null,
+    "heures_max_exigees": null,
+    "langues_exigees": {},
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
+  },
+  {
+   "id": "8870ed2f16406d82",
+   "titre_original": "B767 Simulator Instructor — Japan",
+   "titre_fr": "B767 Simulator Instructor — Japan",
+   "lien": "https://www.allflyingjobs.com/jobs/b767-simulator-instructor",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Asie",
+   "date_publication": "2026-11-27T18:06:02+00:00",
+   "extrait": "Job Description We are seeking an experienced Boeing 767 Simulator Instructor for ad hoc instructing duties to support pilot",
+   "premiere_collecte": "2026-12-09T18:53:41.894220+00:00",
+   "langue_exigee": {
+    "extrait": "understanding of Japanese",
+    "nature": "exigence",
+    "source": "citee"
+   },
+   "criteres": [
+    "activite:essais en vol|mention",
+    "contrat:temps partiel|mention",
+    "responsabilite:instruction|mention",
+    "seniorite:confirmé|mention",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": null,
+    "heures_max_exigees": null,
+    "langues_exigees": {},
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
   }
  ],
- "derniere_collecte": "2026-12-08T16:36:57.587308+00:00",
+ "derniere_collecte": "2026-12-09T18:53:41.894220+00:00",
  "compagnies": {
   "French bee": {
    "offres_ouvertes": 4,
-   "releve_le": "2026-12-08T16:36:57.587308+00:00"
+   "releve_le": "2026-12-09T18:53:41.894220+00:00"
   },
   "Air Caraïbes": {
-   "offres_ouvertes": 10,
-   "releve_le": "2026-12-08T16:36:57.587308+00:00"
+   "offres_ouvertes": 11,
+   "releve_le": "2026-12-09T18:53:41.894220+00:00"
   }
  }
 }
