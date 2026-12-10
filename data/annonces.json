@@ -14824,17 +14824,49 @@
    "texte_lu": true,
    "analyse_langue": 3,
    "analyse_criteres": 5
+  },
+  {
+   "id": "f71b5f07ddf69c03",
+   "titre_original": "A320 First Officer",
+   "titre_fr": "A320 First Officer",
+   "lien": "https://www.allflyingjobs.com/jobs/a320-first-officer",
+   "source": "AllFlyingJobs",
+   "langue": "en",
+   "region": "Monde",
+   "date_publication": "2026-01-17T06:33:44+00:00",
+   "extrait": "Requirements Valid frozen ATPL or ATPL with valid A320 type rating Valid ICAO First Class Medical certificate Minimum 1,500 total",
+   "premiere_collecte": "2026-12-10T20:48:10.346622+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "activite:essais en vol|mention",
+    "activite:hélicoptère|mention",
+    "experience:heures:500-1500|exigence",
+    "licence:ATPL gelé|exigence",
+    "licence:ATPL|exigence",
+    "seniorite:entrée directe commandant|mention"
+   ],
+   "exigences": {
+    "heures_min_exigees": 500,
+    "heures_max_exigees": 500,
+    "langues_exigees": {},
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
   }
  ],
- "derniere_collecte": "2026-12-09T18:53:41.894220+00:00",
+ "derniere_collecte": "2026-12-10T20:48:10.346622+00:00",
  "compagnies": {
   "French bee": {
    "offres_ouvertes": 4,
-   "releve_le": "2026-12-09T18:53:41.894220+00:00"
+   "releve_le": "2026-12-10T20:48:10.346622+00:00"
   },
   "Air Caraïbes": {
    "offres_ouvertes": 11,
-   "releve_le": "2026-12-09T18:53:41.894220+00:00"
+   "releve_le": "2026-12-10T20:48:10.346622+00:00"
   }
  }
 }
