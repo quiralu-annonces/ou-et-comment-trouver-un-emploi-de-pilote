@@ -14856,17 +14856,55 @@
    "texte_lu": true,
    "analyse_langue": 3,
    "analyse_criteres": 5
+  },
+  {
+   "id": "9c9bf67d03b6e9ab",
+   "titre_original": "Officier Pilote de Ligne - (H/F) - CDI - FAAA",
+   "titre_fr": "Officier Pilote de Ligne - (H/F) - CDI - FAAA",
+   "lien": "https://carrieres.airtahiti.com/jobs/8864056-officier-pilote-de-ligne-h-f-cdi-faaa",
+   "source": "Groupe Air Tahiti",
+   "langue": "fr",
+   "region": "Océanie",
+   "date_publication": "2026-12-10T01:38:56+00:00",
+   "extrait": "Leader du transport aérien inter-îles en Polynésie française, Air Tahiti relie depuis plus de 65 ans 48 îles sur un territoire aussi vaste que l’Europe, au service de plus de 90 % de la population. Près d’un million de passagers voyagent avec nous chaque année : familles, élèves, patients, agents publics et visiteurs du monde entier. Avec 1 700 collaborateurs dans les 5 archipels, le Groupe réunit",
+   "premiere_collecte": "2026-12-16T15:55:58.676474+00:00",
+   "langue_exigee": null,
+   "criteres": [
+    "certificat:CRM|mention",
+    "certificat:MCC|exigence",
+    "certificat:RVSM|exigence",
+    "certificat:UPRT|exigence",
+    "certificat:classe 1|exigence",
+    "contrat:CDI|mention",
+    "licence:ATPL|exigence",
+    "licence:CPL|exigence",
+    "licence:FAA|mention",
+    "licence:IR|exigence",
+    "secteur:fret|mention",
+    "secteur:secours et sanitaire|exigence"
+   ],
+   "exigences": {
+    "heures_min_exigees": null,
+    "heures_max_exigees": null,
+    "langues_exigees": {},
+    "type_rating_exige": false,
+    "maintenance": false,
+    "pilotage": true
+   },
+   "texte_lu": true,
+   "analyse_langue": 3,
+   "analyse_criteres": 5
   }
  ],
- "derniere_collecte": "2026-12-16T01:05:11.734572+00:00",
+ "derniere_collecte": "2026-12-16T15:55:58.676474+00:00",
  "compagnies": {
   "French bee": {
    "offres_ouvertes": 3,
-   "releve_le": "2026-12-16T01:05:11.734572+00:00"
+   "releve_le": "2026-12-16T15:55:58.676474+00:00"
   },
   "Air Caraïbes": {
    "offres_ouvertes": 10,
-   "releve_le": "2026-12-16T01:05:11.734572+00:00"
+   "releve_le": "2026-12-16T15:55:58.676474+00:00"
   }
  }
 }
