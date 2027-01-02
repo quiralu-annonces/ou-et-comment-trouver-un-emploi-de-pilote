@@ -14896,15 +14896,15 @@
    "analyse_criteres": 5
   }
  ],
- "derniere_collecte": "2027-01-02T12:08:25.265494+00:00",
+ "derniere_collecte": "2027-01-02T18:55:46.383980+00:00",
  "compagnies": {
   "French bee": {
    "offres_ouvertes": 3,
-   "releve_le": "2027-01-02T12:08:25.265494+00:00"
+   "releve_le": "2027-01-02T18:55:46.383980+00:00"
   },
   "Air Caraïbes": {
    "offres_ouvertes": 6,
-   "releve_le": "2027-01-02T12:08:25.265494+00:00"
+   "releve_le": "2027-01-02T18:55:46.383980+00:00"
   }
  }
 }
